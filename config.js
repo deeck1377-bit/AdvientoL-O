@@ -1,15 +1,11 @@
-// Pega aquí la configuración de tu app web de Firebase
-// (Firebase Console → Configuración del proyecto → Tus apps → SDK config).
-// Mientras esté en null, la página funciona en "modo prueba" (solo guarda en ese dispositivo).
-export const FIREBASE_CONFIG = null;
-
-/* Ejemplo:
+// Configuración de Firebase (proyecto BBDD-LyO)
 export const FIREBASE_CONFIG = {
-  apiKey: "AIza...",
-  authDomain: "tu-proyecto.firebaseapp.com",
-  projectId: "tu-proyecto",
-  storageBucket: "tu-proyecto.appspot.com",
-  messagingSenderId: "123456789",
-  appId: "1:123456789:web:abc123"
+  apiKey: "AIzaSyCtbPrGRFUvokcFnYPq0EaR8YrftsD3rd0",
+  authDomain: "bbdd-lyo.firebaseapp.com",
+  databaseURL: "https://bbdd-lyo-default-rtdb.firebaseio.com",
+  projectId: "bbdd-lyo",
+  storageBucket: "bbdd-lyo.firebasestorage.app",
+  messagingSenderId: "619028650474",
+  appId: "1:619028650474:web:031c0c1d4de04da22c3a93",
+  measurementId: "G-SRS32WFFJK"
 };
-*/
